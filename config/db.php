@@ -1,5 +1,5 @@
 <?php
-// includes/db_connect.php - Unified database connection
+// config/db.php - Unified database connection
 // This file supports BOTH mysqli and PDO
 
 // Database credentials
