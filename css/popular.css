@@ -1,0 +1,37 @@
+/* Popular section wrapper */
+.popular-section {
+  padding: 2px 2px;
+  text-align: center;
+  font-family: "Google Sans Flex";
+}
+
+/* Force horizontal layout */
+.popular-flex {
+  display: flex;
+  flex-direction: row ;
+  width: 100%;
+}
+
+/* Each card */
+.food-card {
+  width: 100%;
+  text-align: center;
+}
+
+/* Image styling */
+.food-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover ;
+  border-radius: 20px;
+  display: block;
+  margin: 0;
+}
+
+/* Text under image */
+.food-card p {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}

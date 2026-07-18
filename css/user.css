@@ -1,0 +1,219 @@
+/* Dorm Diner – User Dashboard */
+
+.ud-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 28px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Section titles */
+.ud-section-title {
+    color: #004aad;
+    margin-bottom: 16px;
+    font-family: 'Google Sans Flex', Arial, sans-serif;
+}
+
+.ud-divider {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 28px 0;
+}
+
+.ud-empty {
+    color: #555;
+    font-size: 15px;
+}
+
+.ud-dash {
+    color: #aaa;
+}
+
+/* ALERTS */
+.ud-alert {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.ud-alert-success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.ud-alert-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+/* TABLES */
+.ud-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+}
+
+/* Profile table */
+.ud-table th {
+    background: #004aad;
+    color: white;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    width: 50%;
+}
+
+.ud-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+    color: #1f2937;
+}
+
+.ud-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Orders table */
+.ud-orders-table thead th {
+    background: #004aad;
+    color: white;
+    padding: 12px 14px;
+    text-align: left;
+    width: auto;
+}
+
+.ud-orders-table tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+.ud-orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.ud-orders-table tbody tr:hover {
+    background: #f0f5ff;
+}
+
+/* Status colours matching original */
+.status-pending          { color: orange;  font-weight: bold; }
+.status-completed        { color: green;   font-weight: bold; }
+.status-cancelled        { color: red;     font-weight: bold; }
+.status-return_requested { color: #7c3aed; font-weight: bold; }
+
+/* FORM TABLE */
+.ud-table-form th {
+    width: 35%;
+    vertical-align: middle;
+}
+
+.ud-table-form td input[type="text"],
+.ud-table-form td input[type="email"],
+.ud-table-form td input[type="password"],
+.ud-table-form td input[type="date"] {
+    width: 100%;
+    max-width: 360px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+.ud-table-form td input:focus {
+    outline: none;
+    border-color: #004aad;
+    box-shadow: 0 0 0 2px rgba(0,74,173,0.15);
+}
+
+.ud-table-form td small {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #888;
+}
+
+.ud-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+    color: #1f2937;
+}
+
+.ud-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #004aad;
+    cursor: pointer;
+}
+
+/* BUTTONS */
+.ud-btn-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.ud-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.ud-btn-primary {
+    background: #004aad;
+    color: white;
+}
+
+.ud-btn-primary:hover {
+    background: #00337a;
+    color: white;
+    text-decoration: none;
+}
+
+.ud-btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.ud-btn-secondary:hover {
+    background: #565e64;
+    color: white;
+    text-decoration: none;
+}
+
+.ud-btn-danger {
+    background: #b30000;
+    color: white;
+}
+
+.ud-btn-danger:hover {
+    background: #800000;
+    color: white;
+    text-decoration: none;
+}
+
+/* Small buttons inside table cells */
+.ud-btn-sm {
+    padding: 5px 12px;
+    font-size: 13px;
+}

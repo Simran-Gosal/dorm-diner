@@ -1,0 +1,236 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9ea;
+    color: #333;
+    padding: 0;        
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+	padding-bottom:500px;
+}
+
+
+.basket-hero {
+    background: #004aad;
+    padding: 24px 40px;
+    text-align: center;
+}
+.basket-hero h1 {
+    font-size: 36px; 
+    font-weight: 700;
+    color: white;
+    margin-bottom: 4px;
+}
+.basket-hero p {
+    font-size: 16px; 
+    color: rgba(255,255,255,0.65);
+    margin: 0;
+}
+
+
+.message {
+    max-width: 900px;
+    margin: 16px auto;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+	font-size: 14px;
+	display: block;
+}
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+.message.warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+
+.basket-main {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #d88764;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.basket-row {
+    display: grid;
+    grid-template-columns: auto 2fr 1fr 1fr auto auto;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+    gap: 14px;
+    transition: background 0.2s ease;
+}
+.basket-row:last-child {
+    border-bottom: none;
+}
+.basket-row:hover {
+    background: #fff9ea;
+}
+.basket-row span {
+    font-size: 0.95em;
+}
+.basket-row input[type="number"] {
+    width: 60px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 12px;
+}
+.basket-row button {
+    background: #004aad;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.basket-row button:hover {
+    background: #003080;
+}
+
+.stock-info {
+    font-size: 0.85em;
+    color: #666;
+    font-style: italic;
+}
+
+.basket-row-img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #F5E8D8;
+    display: block;
+}
+
+.btn-remove {
+    background: #d88764 !important;
+    color: white !important;
+    border: none !important;
+    padding: 8px 14px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+    white-space: nowrap;
+}
+.btn-remove:hover {
+    background: #b96a4f !important;
+}
+
+.basket-totals {
+    max-width: 900px;
+    margin: 20px auto 50px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.basket-total-label {
+    font-weight: bold;
+    font-size: 1.5em; 
+    color: #004aad;
+}
+
+.basket-totals p {
+    font-size: 14px;
+    color: #6b5a45;
+    margin: 0;
+}
+
+.basket-totals-right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.btn-continue {
+    display: inline-block;
+    min-width: 180px;
+    text-align: center;
+    background: #004aad;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+.btn-continue:hover {
+    background: #003080;
+    color: white;
+}
+.btn-checkout {
+    display: inline-block;
+    min-width: 180px;
+    text-align: center;
+    background: #004aad;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+    font-size: 1rem;
+}
+.btn-checkout:hover {
+    background: #003080;
+}
+.btn-checkout:disabled {
+    background: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.basket-empty {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-size: 1em;
+}
+
+@media (max-width: 600px) {
+    .basket-row {
+        grid-template-columns: auto 1fr;
+        gap: 8px;
+    }
+    .basket-totals {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .basket-totals-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+.calories-bar {
+    max-width: 900px;
+    margin: 16px auto;
+    background: rgba(0,74,173,0.07);
+    border: 1px solid rgba(0,74,173,0.15);
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #004aad;
+}

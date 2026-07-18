@@ -1,0 +1,44 @@
+
+.header2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #fff9ea;
+    border-bottom: 1px solid #e0d4c0;
+    box-sizing: border-box;
+}
+
+.header2 #logo-header {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.header2-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px; 
+}
+
+.header2-nav a {
+    font-size: 14px;
+    font-family: "Segoe UI", sans-serif;
+    color: #5a5a5a;
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 28px;
+    background: #ffffff;
+    text-decoration: none;
+    border: 1px solid #e0d4c0;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+    white-space: nowrap;
+}
+.header2-nav a:hover {
+    background: #004aad;
+    color: white;
+    border-color: #004aad;
+    text-decoration: none;
+}
